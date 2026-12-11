@@ -35,6 +35,7 @@ header.site { padding-top: 56px; padding-bottom: 24px; }
 header.site h1 { margin: 0; font-size: 2.2rem; letter-spacing: -0.02em; }
 header.site p { margin: 4px 0 16px; color: var(--muted); }
 header.site p.process { max-width: 680px; color: var(--fg); }
+header.site p a { color: var(--accent); }
 footer.site { padding-bottom: 48px; color: var(--muted); font-size: 0.9rem; }
 footer.site p { margin: 0; padding-top: 24px; border-top: 1px solid var(--line); }
 footer.site a { color: var(--accent); }
