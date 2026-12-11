@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lewis Mohr · Games</title>
+<meta name="description" content="Games by Lewis Mohr, gameplay engineer.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site">
+  <h1>Lewis Mohr</h1>
+  <p>Gameplay engineer. Some of the games I've been building, all in Godot.</p>
+  <nav>
+    <a href="#hoa">hoa</a>
+    <a href="#fortknocks">Fort Knocks</a>
+    <a href="#earshot">Earshot</a>
+    <a href="#cozyspace">Cozy Space</a>
+  </nav>
+</header>
+
+<main>
+  <section class="project" id="hoa">
+    <h2>hoa</h2>
+    <p class="tags">1 to 6 players · Online co-op and spite · Godot 4.7, Jolt, Epic Online Services</p>
+    <p>A game about home improvement and municipal spite. You own a lot on a cul-de-sac and want the nicest house on the street; the Homeowners Association wants the most compliant one. An Inspector walks the street citing violations, and at every meeting the players themselves propose, vote on and repeal the rules they'll all be judged by, including whoever wrote them.</p>
+    <video class="hero" src="media/hoa/trailer.mp4" poster="media/hoa/poster.jpg" controls preload="metadata" playsinline></video>
+    <div class="shots">
+      <img src="media/hoa/1.jpg" alt="The cul-de-sac from the road" loading="lazy">
+      <img src="media/hoa/2.jpg" alt="The Inspector spots a violation" loading="lazy">
+      <img src="media/hoa/3.jpg" alt="Neighbors chasing each other across the street" loading="lazy">
+      <img src="media/hoa/4.jpg" alt="A delivery truck drops off crates" loading="lazy">
+      <img src="media/hoa/5.jpg" alt="Birds at a birdbath" loading="lazy">
+      <img src="media/hoa/6.jpg" alt="Building a shed with a hammer" loading="lazy">
+    </div>
+  </section>
+
+  <section class="project" id="fortknocks">
+    <h2>Fort Knocks</h2>
+    <p class="tags">Multiplayer · Castle siege · Godot 4.7, Jolt, Epic Online Services</p>
+    <p>A multiplayer castle siege. Each player builds a castle on a grid with the gold they have, then everyone's towers and siege engines open fire on each other's walls while squads march across the field. Castles come apart block by block. Lose your keep and you're out.</p>
+    <video class="hero" src="media/fortknocks/trailer.mp4" poster="media/fortknocks/poster.jpg" controls preload="metadata" playsinline></video>
+    <div class="shots">
+      <img src="media/fortknocks/1.jpg" alt="Four castles around a pond" loading="lazy">
+      <img src="media/fortknocks/2.jpg" alt="Cannons firing from a wall" loading="lazy">
+      <img src="media/fortknocks/3.jpg" alt="Cavalry charging across the field" loading="lazy">
+      <img src="media/fortknocks/4.jpg" alt="A tower collapsing in dust" loading="lazy">
+      <img src="media/fortknocks/5.jpg" alt="Every castle under fire at once" loading="lazy">
+      <img src="media/fortknocks/6.jpg" alt="A castle wall taking a volley" loading="lazy">
+    </div>
+  </section>
+
+  <section class="project" id="earshot">
+    <h2>Earshot</h2>
+    <p class="tags">First person · Tactical shooter · Godot 4.7</p>
+    <p>A wounded cop, a hotel full of people who want him dead, and walls thin enough to shoot through. Get from your room to the roof one floor at a time. You can't win a fair fight, so you listen: footsteps and voices carry through the drywall, you brace against a wall to steady your aim, and you fire through it.</p>
+    <video class="hero" src="media/earshot/clip.mp4" poster="media/earshot/poster.jpg" autoplay muted loop playsinline></video>
+    <div class="shots">
+      <img src="media/earshot/1.jpg" alt="The hotel room you start in" loading="lazy">
+      <img src="media/earshot/2.jpg" alt="Chapter card for the first floor" loading="lazy">
+      <img src="media/earshot/3.jpg" alt="Glass shattering in a window frame" loading="lazy">
+      <img src="media/earshot/4.jpg" alt="Ragdolled enemies around a wall" loading="lazy">
+      <img src="media/earshot/5.jpg" alt="Listening from a dark hotel room" loading="lazy">
+    </div>
+  </section>
+
+  <section class="project" id="cozyspace">
+    <h2>Cozy Space</h2>
+    <p class="tags">Single player · Cozy exploration · Godot 4.7</p>
+    <p>Put-put around space in an adorable little rocket. Land on tiny planets, pop out and run around them, meet the aliens who live there and take on their quests. Chunky upgrades let you carry more, fly faster and go further. No ending, just more to find.</p>
+    <video class="hero" src="media/cozyspace/clip.mp4" poster="media/cozyspace/poster.jpg" autoplay muted loop playsinline></video>
+    <div class="shots">
+      <img src="media/cozyspace/1.jpg" alt="Title screen and save slots" loading="lazy">
+      <img src="media/cozyspace/2.jpg" alt="The rocket in orbit around a planet" loading="lazy">
+      <img src="media/cozyspace/3.jpg" alt="On a planet with an alien and the rocket" loading="lazy">
+    </div>
+  </section>
+</main>
+
+<dialog id="lightbox"><img alt=""></dialog>
+
+<script>
+  const box = document.getElementById("lightbox");
+  const big = box.querySelector("img");
+  document.querySelectorAll(".shots img").forEach((img) => {
+    img.addEventListener("click", () => {
+      big.src = img.src;
+      big.alt = img.alt;
+      box.showModal();
+    });
+  });
+  box.addEventListener("click", () => box.close());
+</script>
+</body>
+</html>
